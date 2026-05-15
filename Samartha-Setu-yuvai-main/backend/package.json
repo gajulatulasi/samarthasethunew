@@ -1,0 +1,33 @@
+{
+  "name": "samartha-setu-backend",
+  "version": "1.0.0",
+  "description": "Backend for Samartha Setu Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "dev": "nodemon server.js",
+    "create-indexes": "node scripts/createIndexes.js",
+    "seed-fridges": "node scripts/seedFridges.js",
+    "create-admin": "node scripts/createAdmin.js",
+    "seed-disasters": "node scripts/seedDisasters.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "axios": "^1.13.2",
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^1.41.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "express-validator": "^7.0.1",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.3",
+    "multer": "^1.4.5-lts.1",
+    "socket.io": "^4.6.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
